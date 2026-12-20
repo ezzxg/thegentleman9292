@@ -1,10 +1,8 @@
 [
-  "https://megaezz.site/app/fl.php",
-  "https://api.qorvane.co.uk/flowseed",
-  "https://api.qorvane.co.uk/flowjuanita",
-  "https://cdn.cvattv.com.ar/live/c3eds/ArtearHD/SA_Live_hls_fairplay/ArtearHD.m3u8",
-  "https://cdn.cvattv.com.ar/live/c6eds/Cinemax/SA_Live_hls_fairplay/Cinemax.m3u8",
-  "https://chromecast.cvattv.com.ar/live/c7eds/La_Nacion/SA_Live_hls_fairplay/La_Nacion.m3u8",
-  "https://cdn.cvattv.com.ar/live/c3eds/ESPN2HD/SA_Live_hls_fairplay/ESPN2HD.m3u8",
-  "https://cdn.cvattv.com.ar/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_hls_fairplay/Fox_Sports_Premiun_HD.mpd"
+    "https://api.qorvane.co.uk/flowpropio",
+    "https://api.qorvane.co.uk/flowseed",
+    "https://cdn.cvattv.com.ar/live/c7eds/Todo_Noticias_4K/SA_Live_dash_widevine/Todo_Noticias_4K.mpd",
+    "https://chromecast.cvattv.com.ar/live/c6eds/Viajar/SA_Live_dash_cenc/Viajar.mpd",
+    "https://cdn-py.cvattv.com.ar/live/c6eds/EWTN/SA_Live_dash_enc/EWTN.mpd",
+    "https://cdn-py.cvattv.com.ar/live/c4eds/UNICANAL_C4/SA_Live_dash_enc/UNICANAL_C4.mpd"
 ]
